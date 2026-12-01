@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_weight="1"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:paddingTop="7dp"
+    android:paddingBottom="7dp"
+    android:background="?attr/selectableItemBackground">
+    <ImageView
+        android:id="@+id/stat_icon"
+        android:layout_width="25dp"
+        android:layout_height="25dp"
+        android:importantForAccessibility="no" />
+    <TextView android:id="@+id/stat_value" style="@style/TitleText" android:layout_marginTop="5dp" />
+    <TextView android:id="@+id/stat_label" style="@style/CaptionText" android:layout_marginTop="2dp" />
+</LinearLayout>

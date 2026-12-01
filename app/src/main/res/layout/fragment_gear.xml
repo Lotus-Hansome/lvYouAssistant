@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+    <include layout="@layout/view_toolbar" />
+    <ScrollView
+        android:id="@+id/gear_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scrollbars="none">
+        <LinearLayout style="@style/PageColumn" android:paddingTop="12dp">
+            <LinearLayout
+                android:id="@+id/gear_summary_card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="102dp"
+                android:background="@drawable/bg_card"
+                android:gravity="center_vertical"
+                android:padding="14dp">
+                <ImageView
+                    android:layout_width="72dp"
+                    android:layout_height="76dp"
+                    android:src="@drawable/ic_hiking_pack"
+                    android:importantForAccessibility="no" />
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="12dp"
+                    android:orientation="vertical">
+                    <TextView style="@style/SectionText" android:text="@string/gear_summary" />
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp">
+                        <TextView
+                            android:id="@+id/gear_count"
+                            style="@style/CaptionText"
+                            android:layout_width="0dp"
+                            android:layout_weight="1" />
+                        <TextView
+                            android:id="@+id/gear_percent"
+                            style="@style/CaptionText"
+                            android:textStyle="bold"
+                            android:textColor="@color/green_dark" />
+                    </LinearLayout>
+                    <com.google.android.material.progressindicator.LinearProgressIndicator
+                        android:id="@+id/gear_progress"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        app:indicatorColor="@color/green"
+                        app:indicatorTrackGapSize="0dp"
+                        app:trackStopIndicatorSize="0dp"
+                        app:trackColor="@color/line"
+                        app:trackCornerRadius="4dp"
+                        app:trackThickness="8dp" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/gear_filters"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="3dp"
+                android:orientation="horizontal"
+                android:baselineAligned="false" />
+            <LinearLayout
+                android:id="@+id/gear_groups"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true">
+        <vector android:width="26dp" android:height="26dp" android:viewportWidth="24" android:viewportHeight="24">
+            <path android:fillColor="@color/green" android:pathData="M9.3,2.6 A4.1,4.1 0,1 1,9.29 2.6 M2,21 V19 A7.2,7.2 0,0 1,16.4 19 V21 Z M16.8,4 A3.4,3.4 0,1 1,16.75 10.7 Q18.3,7.6 16.8,4 Z M17.6,13 Q23,13 23,19 V21 H18.2 V19 Q18.2,15 16.5,13 Z"/>
+        </vector>
+    </item>
+    <item android:drawable="@drawable/ic_users" />
+</selector>

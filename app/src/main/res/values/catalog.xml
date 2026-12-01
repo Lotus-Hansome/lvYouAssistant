@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="yading_name">稻城亚丁徒步线</string>
+    <string name="yading_place">四川 · 甘孜稻城</string>
+    <string name="yading_intro">从冲古寺走入洛绒牛场，沿草甸和溪流远望雪山。这条高原徒步线串联森林、牧场与湖泊，可分段安排。</string>
+    <string name="wugong_name">武功山穿越</string>
+    <string name="wugong_place">江西 · 萍乡</string>
+    <string name="wugong_intro">从山脚步道登上高山草甸，沿起伏的山脊走向金顶。清晨的云海与傍晚的草坡，是这段行程最值得停留的风景。</string>
+    <string name="siguniang_name">四姑娘山大峰</string>
+    <string name="siguniang_place">四川 · 阿坝小金</string>
+    <string name="siguniang_intro">从日隆镇进入海子沟，穿过林线、牧场和碎石坡，远望四姑娘山群峰。页面里程为大本营往返登顶段。</string>
+    <string name="lugu_name">泸沽湖环湖</string>
+    <string name="lugu_place">滇川交界 · 泸沽湖</string>
+    <string name="lugu_intro">沿湖岸串起村落、半岛与草海，在开阔的观景处停下，看天光落在湖面上。</string>
+    <string name="camp_name">武功山草甸露营</string>
+    <string name="camp_place">江西 · 武功山金顶</string>
+    <string name="camp_intro">沿石阶走向金顶附近的指定营地，傍晚看群山剪影，次日清晨在草甸等待日出。</string>
+    <string name="cycle_name">泸沽湖湖畔骑行</string>
+    <string name="cycle_place">云南 · 宁蒗</string>
+    <string name="cycle_intro">从大落水村沿湖骑向里格半岛，串联亲水村落与湖岸观景台。示例行程包含途中多次观景停留。</string>
+    <string name="days_23">2–3 天</string>
+    <string name="days_12">1–2 天</string>
+    <string name="hours_68">6–8 h</string>
+    <string name="hours_34">3–4 h</string>
+    <string name="walker">山野行者</string>
+    <string name="deer">徒步小鹿</string>
+    <string name="walker_bio">周末喜欢走长线，最熟悉的是武功山的草甸和山脊。</string>
+    <string name="deer_bio">喜欢川西的雪山，总会给沿途的风景留一点拍照时间。</string>
+    <string name="sample_post_ridge">周末去爬了武功山，云海太美了！一路有同伴，推荐给喜欢徒步的朋友们！</string>
+    <string name="sample_post_summit">四姑娘山打卡成功！虽然有点累，但山顶的风景真的值得！</string>
+    <string name="sample_post_lake">在泸沽湖边慢慢走了一天，最喜欢转过弯时突然出现的那一片蓝。</string>
+    <string name="reply_ridge">草甸的颜色真好看，我也想去走走。</string>
+    <string name="reply_summit">恭喜登顶！雪山太漂亮了。</string>
+    <string-array name="gear_clothes">
+        <item>冲锋衣</item>
+        <item>速干衣</item>
+        <item>登山裤</item>
+        <item>保暖内衣</item>
+    </string-array>
+    <string-array name="gear_food">
+        <item>饮用水</item>
+        <item>能量棒</item>
+        <item>便携路餐</item>
+    </string-array>
+    <string-array name="gear_medicine">
+        <item>创可贴</item>
+        <item>个人常用药</item>
+    </string-array>
+    <string-array name="gear_tools">
+        <item>登山杖</item>
+        <item>头灯</item>
+        <item>充电宝</item>
+        <item>指南针</item>
+        <item>离线地图</item>
+        <item>哨子</item>
+        <item>备用电池</item>
+    </string-array>
+</resources>

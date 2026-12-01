@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reply_lake">湖水好蓝！我也想沿着泸沽湖走一段。</string>
+    <string name="sample_chat_greeting">你好！我常去武功山徒步，有想聊的路线可以留言。</string>
+    <string name="sample_chat_walker_reply">收到你的留言啦！下次聊聊你想走的路线吧。</string>
+    <string name="sample_chat_deer_reply">收到啦！下次一起聊聊沿途的风景吧。</string>
+</resources>

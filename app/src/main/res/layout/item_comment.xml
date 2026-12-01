@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="8dp"
+    android:paddingBottom="8dp"
+    android:gravity="center_vertical"
+    android:baselineAligned="false"
+    android:orientation="horizontal">
+    <ImageButton
+        android:id="@+id/comment_avatar"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:layout_marginEnd="8dp"
+        android:background="@drawable/bg_circle"
+        android:clipToOutline="true"
+        android:scaleType="centerCrop" />
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+        <TextView
+            android:id="@+id/comment_author"
+            style="@style/CaptionText"
+            android:textStyle="bold"
+            android:textColor="@color/green_dark" />
+        <TextView android:id="@+id/comment_body" style="@style/BodyText" android:layout_marginTop="3dp" />
+    </LinearLayout>
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/comment_delete"
+        style="@style/Widget.Material3.Button.TextButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:minWidth="@dimen/touch_size"
+        android:minHeight="@dimen/touch_size"
+        android:text="@string/delete_comment_action"
+        android:textColor="@color/red_dark"
+        android:visibility="gone" />
+</LinearLayout>

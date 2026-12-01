@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/CardColumn"
+    android:layout_marginTop="@dimen/row_space">
+    <LinearLayout
+        android:id="@+id/group_header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="@dimen/gear_header_height"
+        android:gravity="center_vertical"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:background="?attr/selectableItemBackground">
+        <ImageView
+            android:id="@+id/group_icon"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:background="@drawable/bg_tile"
+            android:padding="6dp"
+            android:importantForAccessibility="no" />
+        <TextView
+            android:id="@+id/group_name"
+            style="@style/RowTitle"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_marginStart="10dp" />
+        <ImageView
+            android:id="@+id/group_expand"
+            android:layout_width="21dp"
+            android:layout_height="21dp"
+            android:src="@drawable/ic_down"
+            android:importantForAccessibility="no" />
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/group_items"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="14dp"
+        android:paddingEnd="12dp"
+        android:orientation="vertical" />
+</LinearLayout>

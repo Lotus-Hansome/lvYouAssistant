@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_start">发消息</string>
+    <string name="chat_title">与%1$s的私信</string>
+    <string name="chat_simulation">本地模拟聊天，对方会自动回复。</string>
+    <string name="chat_empty">还没有聊天记录</string>
+    <string name="chat_input_hint">输入私信</string>
+    <string name="chat_self">我</string>
+    <string name="chat_message_meta">%1$s · %2$s</string>
+</resources>

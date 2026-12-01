@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="green">#34A853</color>
+    <color name="blue">#4A90E2</color>
+    <color name="orange">#FF8A34</color>
+    <color name="yellow">#FFC107</color>
+    <color name="purple">#8E6CE8</color>
+    <color name="page">#F5F7FA</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="ink">#182521</color>
+    <color name="muted">#52645E</color>
+    <color name="line">#E6ECE9</color>
+    <color name="green_dark">#207642</color>
+    <color name="green_pale">#E8F5EC</color>
+    <color name="blue_dark">#245E9F</color>
+    <color name="blue_pale">#EAF3FF</color>
+    <color name="orange_dark">#994813</color>
+    <color name="orange_pale">#FFF0E1</color>
+    <color name="red">#DC5149</color>
+    <color name="red_dark">#AA382F</color>
+    <color name="red_pale">#FDEBE8</color>
+    <color name="purple_pale">#F0EBFC</color>
+    <color name="yellow_pale">#FFF5D4</color>
+    <color name="weather_start">#C2E1FF</color>
+    <color name="weather_end">#EAF3FF</color>
+    <color name="profile_sky">#DCEEFF</color>
+    <color name="shade_bottom">#BA10251E</color>
+    <color name="shade_side">#580A2630</color>
+    <color name="glass">#48112121</color>
+    <color name="dot_inactive">#88FFFFFF</color>
+</resources>

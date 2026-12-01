@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/toolbar_height"
+    android:background="@color/white"
+    android:paddingStart="4dp"
+    android:paddingEnd="4dp">
+    <TextView android:id="@+id/toolbar_title" style="@style/TitleText" android:layout_gravity="center" />
+    <ImageButton
+        android:id="@+id/toolbar_back"
+        style="@style/IconButton"
+        android:layout_gravity="start|center_vertical"
+        android:contentDescription="@string/back"
+        android:src="@drawable/ic_back" />
+    <ImageButton
+        android:id="@+id/toolbar_action"
+        style="@style/IconButton"
+        android:layout_gravity="end|center_vertical" />
+</FrameLayout>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout style="@style/DialogColumn" android:paddingTop="24dp">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical">
+            <ImageView
+                android:id="@id/hiker_avatar"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:background="@drawable/bg_circle"
+                android:clipToOutline="true"
+                android:scaleType="centerCrop"
+                android:importantForAccessibility="no" />
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="12dp"
+                android:orientation="vertical">
+                <TextView android:id="@id/hiker_name" style="@style/SectionText" />
+                <TextView
+                    android:id="@+id/hiker_relationship"
+                    style="@style/CaptionText"
+                    android:layout_marginTop="3dp"
+                    android:textColor="@color/green_dark" />
+            </LinearLayout>
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/hiker_follow"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:minHeight="@dimen/touch_size" />
+        </LinearLayout>
+        <TextView
+            android:id="@id/hiker_bio"
+            style="@style/BodyText"
+            android:layout_width="match_parent"
+            android:layout_marginTop="12dp" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/hiker_message"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:minHeight="@dimen/touch_size"
+            android:text="@string/chat_start"
+            app:icon="@drawable/ic_plane"
+            app:iconSize="18dp" />
+        <TextView
+            android:id="@+id/hiker_posts_title"
+            style="@style/RowTitle"
+            android:layout_marginTop="@dimen/section_gap" />
+        <LinearLayout
+            android:id="@+id/hiker_posts"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:divider="@drawable/divider_horizontal"
+            android:showDividers="middle" />
+    </LinearLayout>
+</ScrollView>

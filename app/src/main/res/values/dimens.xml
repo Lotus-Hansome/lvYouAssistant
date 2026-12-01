@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="page_gutter">16dp</dimen>
+    <dimen name="card_radius">16dp</dimen>
+    <dimen name="tile_radius">12dp</dimen>
+    <dimen name="section_gap">16dp</dimen>
+    <dimen name="row_space">10dp</dimen>
+    <dimen name="photo_gap">7dp</dimen>
+    <dimen name="post_gallery_height">116dp</dimen>
+    <dimen name="toolbar_height">56dp</dimen>
+    <dimen name="touch_size">48dp</dimen>
+    <dimen name="nav_height">64dp</dimen>
+    <dimen name="route_photo_size">118dp</dimen>
+    <string name="hero_ratio" translatable="false">1.84:1</string>
+    <dimen name="panorama_height">120dp</dimen>
+    <dimen name="gear_header_height">52dp</dimen>
+    <dimen name="gear_check_height">44dp</dimen>
+    <dimen name="profile_top_space">40dp</dimen>
+    <dimen name="profile_row_height">58dp</dimen>
+</resources>

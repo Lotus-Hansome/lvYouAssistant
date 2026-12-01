@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+    <TextView
+        android:id="@+id/post_body"
+        style="@style/BodyText"
+        android:layout_width="match_parent"
+        android:layout_marginTop="9dp"
+        android:lineSpacingExtra="3dp"
+        android:textSize="18sp" />
+    <LinearLayout
+        android:id="@+id/post_gallery"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/post_gallery_height"
+        android:layout_marginTop="10dp"
+        android:orientation="horizontal" />
+</LinearLayout>

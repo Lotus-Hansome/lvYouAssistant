@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true">
+        <vector android:width="26dp" android:height="26dp" android:viewportWidth="24" android:viewportHeight="24">
+            <path android:fillColor="@color/green" android:pathData="M1,10.8 L12,1.8 L23,10.8 L20.4,11 V21.4 H13.9 V15 H10.1 V21.4 H3.6 V11 Z"/>
+        </vector>
+    </item>
+    <item android:drawable="@drawable/ic_home" />
+</selector>

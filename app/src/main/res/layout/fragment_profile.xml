@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/profile_scroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_profile"
+    android:fillViewport="true"
+    android:scrollbars="none">
+    <LinearLayout style="@style/PageColumn" android:paddingTop="@dimen/profile_top_space">
+        <LinearLayout
+            android:id="@+id/profile_identity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="94dp"
+            android:paddingTop="7dp"
+            android:paddingBottom="14dp"
+            android:gravity="center_vertical"
+            android:background="?attr/selectableItemBackground">
+            <ImageView
+                android:layout_width="86dp"
+                android:layout_height="86dp"
+                android:background="@drawable/bg_circle"
+                android:clipToOutline="true"
+                android:scaleType="centerCrop"
+                android:src="@drawable/photo_sunset"
+                android:importantForAccessibility="no" />
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="14dp"
+                android:orientation="vertical">
+                <TextView
+                    android:id="@+id/profile_name"
+                    style="@style/TitleText"
+                    android:maxLines="2"
+                    android:ellipsize="end" />
+                <TextView
+                    android:id="@+id/profile_bio"
+                    style="@style/CaptionText"
+                    android:layout_marginTop="3dp"
+                    android:maxLines="2"
+                    android:ellipsize="end" />
+                <TextView
+                    android:id="@+id/profile_phone"
+                    style="@style/CaptionText"
+                    android:layout_marginTop="3dp" />
+            </LinearLayout>
+            <ImageView
+                android:layout_width="21dp"
+                android:layout_height="21dp"
+                android:src="@drawable/ic_right"
+                android:importantForAccessibility="no" />
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/profile_stats"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp"
+            android:background="@drawable/bg_card"
+            android:gravity="center_vertical"
+            android:showDividers="middle"
+            android:divider="@drawable/divider_vertical"
+            android:dividerPadding="12dp"
+            android:orientation="horizontal" />
+        <LinearLayout
+            android:id="@+id/profile_menu"
+            style="@style/CardColumn"
+            android:layout_marginTop="@dimen/section_gap"
+            android:showDividers="middle"
+            android:divider="@drawable/divider_horizontal" />
+    </LinearLayout>
+</ScrollView>

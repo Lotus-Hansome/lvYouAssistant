@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hero_ratio" translatable="false">1.55:1</string>
+    <dimen name="panorama_height">145dp</dimen>
+    <dimen name="gear_header_height">58dp</dimen>
+    <dimen name="gear_check_height">50dp</dimen>
+    <dimen name="profile_top_space">62dp</dimen>
+    <dimen name="profile_row_height">66dp</dimen>
+</resources>

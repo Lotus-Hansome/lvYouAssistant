@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/home_scroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:scrollbars="none">
+    <LinearLayout style="@style/PageColumn">
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="12dp"
+            android:paddingBottom="16dp">
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:orientation="vertical">
+                <TextView style="@style/TitleText" android:textSize="29sp" android:text="@string/app_name" />
+                <TextView
+                    style="@style/CaptionText"
+                    android:layout_marginTop="2dp"
+                    android:text="@string/home_subtitle" />
+            </LinearLayout>
+            <FrameLayout
+                android:layout_width="@dimen/touch_size"
+                android:layout_height="@dimen/touch_size"
+                android:layout_gravity="end|center_vertical">
+                <ImageButton
+                    android:id="@+id/home_bell"
+                    style="@style/IconButton"
+                    android:contentDescription="@string/notifications"
+                    android:src="@drawable/ic_bell" />
+                <TextView
+                    android:id="@+id/home_unread"
+                    style="@style/UnreadBadge"
+                    android:layout_gravity="top|end"
+                    android:importantForAccessibility="no"
+                    android:visibility="gone" />
+            </FrameLayout>
+        </FrameLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_card"
+            android:clipToOutline="true">
+            <androidx.viewpager.widget.ViewPager
+                android:id="@+id/hero_pager"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintDimensionRatio="@string/hero_ratio" />
+            <LinearLayout
+                android:id="@+id/hero_dots"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:importantForAccessibility="noHideDescendants"
+                android:layout_marginBottom="12dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <LinearLayout
+            android:id="@+id/home_weather"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="82dp"
+            android:layout_marginTop="12dp"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp"
+            android:gravity="center_vertical"
+            android:background="@drawable/bg_weather"
+            android:foreground="?attr/selectableItemBackground">
+            <ImageView
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:src="@drawable/ic_weather"
+                android:importantForAccessibility="no" />
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="10dp"
+                android:orientation="vertical">
+                <TextView style="@style/SectionText" android:text="@string/weather_title" />
+                <TextView
+                    style="@style/CaptionText"
+                    android:layout_marginTop="2dp"
+                    android:textColor="@color/blue_dark"
+                    android:text="@string/weather_subtitle" />
+            </LinearLayout>
+            <ImageView
+                android:layout_width="19dp"
+                android:layout_height="19dp"
+                android:src="@drawable/ic_right"
+                android:importantForAccessibility="no" />
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/home_shortcuts"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:baselineAligned="false"
+            android:orientation="horizontal" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center_vertical">
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_flame"
+                android:importantForAccessibility="no" />
+            <TextView
+                style="@style/SectionText"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_marginStart="5dp"
+                android:text="@string/popular" />
+            <TextView
+                android:id="@+id/home_more"
+                style="@style/CaptionText"
+                android:minHeight="44dp"
+                android:gravity="center_vertical"
+                android:drawableEnd="@drawable/ic_right"
+                android:text="@string/more" />
+        </LinearLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/home_feature"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_card"
+            android:clipToOutline="true"
+            android:foreground="?attr/selectableItemBackground">
+            <ImageView
+                android:id="@+id/feature_photo"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:scaleType="centerCrop"
+                android:importantForAccessibility="no"
+                app:layout_constraintDimensionRatio="2.05:1"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent" />
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:background="@drawable/shade_bottom"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent" />
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_margin="14dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent">
+                <TextView
+                    android:id="@+id/feature_name"
+                    style="@style/SectionText"
+                    android:textColor="@color/white" />
+                <include layout="@layout/view_route_badges" />
+            </LinearLayout>
+            <ImageButton
+                android:id="@+id/feature_favorite"
+                style="@style/ImageFavorite"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+</ScrollView>
